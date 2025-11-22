@@ -1,0 +1,21 @@
+{
+  "name": "cf-ip-update",
+  "version": "1.0.0",
+  "description": "Cloudflare DNS IP update script",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "cloudflare",
+    "dns",
+    "ip-update"
+  ],
+  "author": "Burak Şahin",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.3.1"
+  }
+}
+
